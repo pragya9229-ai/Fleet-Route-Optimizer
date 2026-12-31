@@ -1,35 +1,4 @@
-<div align="center">
-  <img src="assets/logo.png" alt="Fleet Route Optimizer Logo" width="400px"/>
-</div>
-
-<h1 align="center"> Fleet Route Optimizer [CVRPTW]</h1>
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.121.0-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-18.0+-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
-
-![OR-Tools](https://img.shields.io/badge/OR--Tools-Solver-4285F4?style=flat-square&logo=google&logoColor=white)
-![Gurobi](https://img.shields.io/badge/Gurobi-Solver-EE3124?style=flat-square)
-![OSRM](https://img.shields.io/badge/OSRM-Routing-39A9DB?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-Cache-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-</div>
-
-> **Capacitated Vehicle Routing Problem with Time Windows** - An advanced optimization system for logistics and delivery route planning
-> ⚠️ **Note**: This is not a production-ready project but has a clean architecture, demonstrating professional vehicle routing optimization techniques.
-
-<div align="center">
-
-[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=9CSNUCM9FX53S)
-
-**💙 Support this project! If you find it useful, consider buying me a coffee ☕**
-
-</div>
-
+### Fleet Route Optimizer
 
 ## 📋 Overview
 
