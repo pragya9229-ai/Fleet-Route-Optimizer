@@ -76,7 +76,7 @@ results/                           Saved solutions (one JSON file per run)
 docker/                            Compose setup
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
