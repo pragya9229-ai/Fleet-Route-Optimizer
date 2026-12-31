@@ -24,10 +24,6 @@ Fleet Route Optimizer is a comprehensive web-based application for solving compl
 - 🔄 **Server-Sent Events**: Real-time log streaming during optimization
 - 🎨 **Pydantic Models**: Type-safe data validation and serialization
 
-<div align="center">
-  <img src="assets/screenshots/demo.gif" alt="Fleet Route Optimizer Demo" width="auto"/>
-</div>
-
 ## 🏗️ Project Structure
 
 ```
