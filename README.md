@@ -1,10 +1,12 @@
 ### Fleet Route Optimizer
 
-## 🚀 Live Demo
+##  Live Demo - https://fleet-route-optimizer-1.onrender.com
 
-**Fleet Route Optimizer:** 
-https://fleet-route-optimizer-1.onrender.com
-## 📋 Overview
+
+https://github.com/user-attachments/assets/e91a6557-5e86-40c8-bf35-6f865b4585cb
+
+
+##  Overview
 
 Fleet Route Optimizer is a comprehensive web-based application for solving complex vehicle routing problems with constraints including:
 
@@ -14,21 +16,21 @@ Fleet Route Optimizer is a comprehensive web-based application for solving compl
 - **Real Distance Matrix**: Uses actual travel distances and times (morning/afternoon/evening traffic)
 - **Dynamic Service Time**: Calculated based on delivery size (10 min + 2 min per unit)
 
-### ✨ Key Features
+###  Key Features
 
-- 🎯 **Two Solver Engines**: OR-Tools (open-source) and Gurobi (commercial)
-- 📊 **Interactive Web UI**: Real-time visualization and route management
-- 🗺️ **Map Integration**: Visual representation of routes on interactive maps
-- 💾 **Distance Cache**: Persistent storage to avoid redundant calculations
-- 🌐 **Real Distance Matrix**: OSRM routing service for accurate travel times
-- 🕐 **Time-Based Routing**: Different travel times for morning/afternoon/evening traffic
-- 📈 **Detailed Analytics**: Comprehensive metrics and statistics
-- 🐳 **Docker Support**: Easy deployment with Docker Compose
-- 🏗️ **Clean Architecture**: Modular, maintainable, and scalable codebase
-- 🔄 **Server-Sent Events**: Real-time log streaming during optimization
-- 🎨 **Pydantic Models**: Type-safe data validation and serialization
+-  **Two Solver Engines**: OR-Tools (open-source) and Gurobi (commercial)
+-  **Interactive Web UI**: Real-time visualization and route management
+-  **Map Integration**: Visual representation of routes on interactive maps
+-  **Distance Cache**: Persistent storage to avoid redundant calculations
+-  **Real Distance Matrix**: OSRM routing service for accurate travel times
+-  **Time-Based Routing**: Different travel times for morning/afternoon/evening traffic
+-  **Detailed Analytics**: Comprehensive metrics and statistics
+-  **Docker Support**: Easy deployment with Docker Compose
+-  **Clean Architecture**: Modular, maintainable, and scalable codebase
+-  **Server-Sent Events**: Real-time log streaming during optimization
+-  **Pydantic Models**: Type-safe data validation and serialization
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 src/
@@ -264,71 +266,9 @@ docker-compose up --build
 # Web UI: http://localhost:3000
 ```
 
-## 📊 Performance Considerations
-
-- **Distance Cache**: Uses SQLite to cache OSRM API calls, drastically reducing API requests
-- **Traffic Patterns**: Adjusts travel times based on delivery time windows (morning/afternoon/evening)
-- **Service Time**: Dynamic calculation based on delivery size (10 min base + 2 min per unit)
-- **Solver Selection**: OR-Tools for speed, Gurobi for optimality
-- **Modular Architecture**: Improved maintainability and testability
-- **Type Safety**: Pydantic models ensure data integrity
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Follow the existing code structure and style
-4. Add type hints and docstrings
-5. Update tests if applicable
-6. Commit your changes (`git commit -m 'Add amazing feature'`)
-7. Push to the branch (`git push origin feature/amazing-feature`)
-8. Submit a pull request
-
-### Code Style
-
-- Follow PEP 8 guidelines
-- Use type hints for all functions
-- Add comprehensive docstrings
-- Keep functions small and focused
-- Use Pydantic models for data validation
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Google OR-Tools**: Powerful open-source optimization library
-- **Gurobi**: Industry-leading mathematical optimization solver
-- **OSRM**: Open Source Routing Machine for real-world routing data
-- **FastAPI**: Modern, fast web framework for building APIs
-- **React**: Frontend library for building user interfaces
-- **Pydantic**: Data validation using Python type annotations
-
-## 📞 Support
-
-For questions, issues, or suggestions:
-- 📝 Open an issue on GitHub
-
-## 🚀 Roadmap
-
-- [ ] Complete unit test coverage
-- [ ] Add integration tests
-- [ ] Add more solver engines (e.g., LocalSolver, HGS-CVRP)
-- [ ] WebSocket support for real-time updates
-- [ ] Enhanced map visualization
-- [ ] Multi-depot support
-- [ ] Vehicle type constraints
-
----
-
-<div align="center">
-
-**Fleet Route Optimizer [CVRPTW]**
-
-Made with ❤️ for logistics optimization
 
 🚚 Clean Architecture • 🏗️ Modular Design • ⚡ High Performance
 
